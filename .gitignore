@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.db
+*.sqlite3
+backend/models/trained/*.joblib
+backend/models/trained/*.pkl
+backend/models/artifacts/*
+!backend/models/trained/.gitkeep
+!backend/models/artifacts/.gitkeep
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+.env
+frontend/.env
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+.pytest_cache/
